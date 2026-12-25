@@ -1,8 +1,8 @@
-# EeveeSpotifyEvolved — build-tools mirror
+# Auralis — build-tools mirror
 
 This repository exists for **one reason**: it mirrors the third-party build-time
 dependencies that
-[zbzxbg/EeveeSpotifyEvolved](https://github.com/zbzxbg/EeveeSpotifyEvolved)'s
+[zbzxbg/Auralis](https://github.com/zbzxbg/Auralis)'s
 GitHub Actions workflows download while building.
 
 Those dependencies normally come from third-party **personal** repositories. If
@@ -54,7 +54,7 @@ Notes:
 
 1. Download the new artifact from upstream and record its sha256.
 2. Publish a new release here, keeping the same asset filenames.
-3. Update the references in `EeveeSpotifyEvolved`:
+3. Update the references in `Auralis`:
    - `.github/workflows/build-ipa-with-orion.yml` — the `cyan` install line
    - `.github/workflows/build-ipa-with-orion-patched.yml` — the `cyan` install
      line, plus the `ipapatch` URL and expected sha256
